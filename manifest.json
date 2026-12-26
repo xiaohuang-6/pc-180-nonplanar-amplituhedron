@@ -20,8 +20,8 @@
       "sha256": "8e82d5615c6f60a4d9a4a97163ae0a9d6b58b954aa25c78fbf8575546eeb61b4"
     },
     "README.md": {
-      "bytes": 5228,
-      "sha256": "2a79f98128b90a2f47fdab637a32c44575973eec60255a16015cf8b2c9bd8c76"
+      "bytes": 7527,
+      "sha256": "c5ebb9aee1f7d94eca64ce772f450852683fc46ed790768f350142532ed263fc"
     },
     "certificates/pc180_certificate.json": {
       "bytes": 4522,
@@ -48,12 +48,12 @@
       "sha256": "7e5c52218498a6981f7e4a962b569d17dd3bc1db6b4311314a57d7816ea3c4a7"
     },
     "log.md": {
-      "bytes": 5158,
-      "sha256": "a7200d913226327a1ff52aefa01c889286d320394cea1fd105ff75c0237418e6"
+      "bytes": 6720,
+      "sha256": "21c0c279a97d0c89c8532f9eb2b8f4be7fc5045e81469b38c9d96c7ba9fd36bd"
     },
     "proof.md": {
-      "bytes": 18835,
-      "sha256": "04355fdd70f6fbf6041ede52c487cb8528b3720b31d83864c389f00367a99cd3"
+      "bytes": 22085,
+      "sha256": "988b462c1e40dacbdc8e02dc313599aa5ff8276ebf75f92264ef871b985668db"
     },
     "src/generate_proofs.py": {
       "bytes": 10978,
@@ -64,8 +64,8 @@
       "sha256": "8a3d96226b6b7a651de72bda5c0698288fcee5012284e2e8a0c170e2928fe0e0"
     },
     "trace/events.jsonl": {
-      "bytes": 2450,
-      "sha256": "02da4bae7cc04688ad43629cd5497e744f2df9e6a87fe30f228f9b32c44d7883"
+      "bytes": 3036,
+      "sha256": "6e686492d7f6e62664c579643b355831b78d4dc71499a91a3f5462690f00f0cf"
     },
     "verify.sh": {
       "bytes": 207,
