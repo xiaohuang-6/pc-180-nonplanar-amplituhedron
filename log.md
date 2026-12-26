@@ -1,0 +1,25 @@
+# Development and Computation Log — PC-180
+
+1. **Problem setup and literature grounding:**
+   - Read Physics Commons problem PC-180 (*An amplituhedron-like construction for nonplanar $\mathcal{N}=4$ super-Yang–Mills amplitudes*) and checked all existing GitHub issues (`--state all`): found accepted community solution [#222](https://github.com/OpenRSI-Foundation/physics-commons/issues/222) (`DTitovAI`, 24 chambers, 1 facet-connected component, PL 4-ball order complex) and open submission [#3907](https://github.com/OpenRSI-Foundation/physics-commons/issues/3907) (`TianyuCodings`, 20 chambers, 1 component, explicitly informed by maintainer `Schuture` on 2026-12-21 that a smaller chamber-count result requires an exact exclusion proof for any claim of global minimality or uniqueness).
+   - Downloaded and read primary arXiv sources: `arXiv:2512.25005v1` (Lisitsyn, Oktem, Sherman-Bennett, Trnka, Secs. 5.1–5.4.2, Eqs. 99–101), `arXiv:1512.08591` (Bern, Herrmann, Litsey, Stankowicz, Trnka, Sec. 4 & Conclusion), `arXiv:1412.8475` (Arkani-Hamed, Bourjaily, Cachazo, Trnka), `arXiv:2208.02262`, and `arXiv:2211.05772`.
+
+2. **Exact atomic super-chamber reduction:**
+   - Partitioned all $2^{7-2}\cdot 6! = 23{,}040$ real chambers of $G(2,7)(\mathbb{R})$ under the six forbidden (non-pole) hyperplanes $\mathcal{B} = \{25, 27, 34, 36, 47, 56\}$.
+   - Discovered that the $360$ dihedral orders decompose into exactly $102$ connected components ($30\times 1 + 30\times 2 + 12\times 3 + 6\times 5 + 12\times 6 + 6\times 9 + 6\times 13 = 360$), every one $\tau$-orientable and with trivial $\mathbb{F}_2^6$ sign-shift holonomy (`mult = 1`), zero internal good facets (`self_loops = 0`), and unique relative sign $\tau$ and mask shift $\Delta m$ across all $423$ quotient edges.
+   - Mapped every super-chamber into the $120$-dimensional Kleiss–Kuijf Parke–Taylor basis (entries in $\{-1,0,1\}$), discovering rank $26$ (identical to the rank of the $30$ good super-chambers alone) and an exact unimodular integer left-inverse (`max_den = 1`) giving the reduced $26 \times 102$ integer system $C_{26} m = d_{26}$.
+   - Verified the $12$-element symmetry group $\mathrm{Aut}(F) \cong S_3 \times \mathbb{Z}_2 = \mathrm{Aut}(K_3 \square K_2)$ acting exactly on $K^2$, $D$, and the $204$-vertex $\tau$-compatible graph.
+
+3. **Discovery of global minimum $k^* = 20$ and unique `Aut(F)` orbit:**
+   - Exhausted the $30$ good super-chambers first (`{-1,0,1}^30`: minimum support `6` in `6` components, `24`-chamber solutions all disconnected) and verified published Eq. (101) decomposes into `9` super-chambers (`3×5 + 3×2 + 3×1`, `0` good internal facets, `18` bad internal facets, `132` exposed facets, `9` components, equal to $-F(C)$ in the ascending-bracket convention).
+   - Ran lazy vertex-cut MILP on the deduplicated $204$-vertex $\tau$-compatible graph (Slurm `shared_interactive`, job `63957616` & follow-up): eliminated `w = 15, 18, 19` in 5 rounds (120 $\mathrm{Aut}(F)$-closed vertex cuts) and hit `w = 20` on iteration 55 (`14` tiles: `8×1 + 6×2`).
+   - Enumerated all `mult = 1` connected solutions with $w \le 20$: exhausted in 13 iterations with exactly `1` $\mathrm{Aut}(F)$ orbit (stabilizer order $2$, orbit size $6 \times 64 = 384$ real chamber sets, zero $\mathbb{F}_2^6$ holonomy, zero bad pairs).
+   - Proved unrestricted-multiplicity infeasibility for $w \le 19$ in both HiGHS (`status = 2`) and via orbit-decomposed exact integer Farkas branch-and-bound certificates (zero solver trust!).
+
+4. **Exact zero-trust Farkas certificates and geometry audit:**
+   - `certificates/proof_19_m1.json.gz` (32 KB): `168` branches, `169` exact integer Farkas leaves (`mult = 1`, $w \le 19$ infeasible).
+   - `certificates/proof_19_mult_orbits.json.gz` (505 KB): `5,665` exact integer Farkas leaves covering all `53` $\mathrm{Aut}(F)$ orbits of `mult >= 2` (`20` `ge3` + `11` `opp2` + `22` `same2`) at $w \le 19$.
+   - `certificates/proof_20_m1_unique.json.gz` (107 KB): `784` branches, `785` exact integer Farkas leaves proving Orbit 0 is the unique `mult = 1` realization at $w = 20$.
+   - `certificates/proof_20_mult_orbits.json.gz` (1.6 MB): `14,577` branches, `14,630` exact integer Farkas leaves covering all `53` `mult >= 2` orbits at $w = 20$ (sole quotient hit `same2 rep=39` certified strictly disconnected by `no_hol_k=19`).
+   - Double-run `bash verify.sh` on Perlmutter CPU compute node (`job 63959897`, 20 s total): `certificates/pc180_certificate.json` byte-identical across both runs; `16/16` adversarial tamper cases rejected; `submission/chambers.json` SHA-256 `8a3d96226b6b7a651de72bda5c0698288fcee5012284e2e8a0c170e2928fe0e0`.
+   - Selected the cleanest canonical representative (`perm=(1,3,2,5,4,7,6)`, `rev=True`, `mask=0`): only `12/140` minus signs, literally fixed elementwise by $(2\,4)(3\,5)$, forming a contractible CW complex of `1` solid 3-cube (`[1,7]×[2,4]×[3,5]`), `4` square flaps, and `4` pendant leaves ($\chi = 20 - 28 + 10 - 1 = 1$), with exact $\mathbb{Q}$-rank `20/20` (pivot minor $\det = -1$) and `8` exposed codimension-2 null disjoint-pair faces on `5` pole pairs verifying pseudo-positivity.

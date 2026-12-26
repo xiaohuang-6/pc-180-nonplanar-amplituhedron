@@ -1,0 +1,14 @@
+{"event":"start","problem":"PC-180","role":"solver","tool":"antigravity-cli"}
+{"event":"issue_audit","existing_issues":[{"number":222,"state":"CLOSED","chambers":24,"components":1,"status":"accepted"},{"number":3907,"state":"OPEN","chambers":20,"components":1,"note":"review requested exact exclusion proof for minimality or uniqueness"}]}
+{"event":"literature","sources":["arXiv:2512.25005v1","arXiv:1512.08591","arXiv:1412.8475","arXiv:2208.02262","arXiv:2211.05772"]}
+{"event":"atomic_reduction","real_chambers":23040,"dihedral_orders":360,"super_chambers":102,"size_histogram":{"1":30,"2":30,"3":12,"5":6,"6":12,"9":6,"13":6},"all_orientable":true,"all_trivial_holonomy":true,"good_self_loops":0,"quotient_edges":423,"tau_compatible_edges_204":846,"kk_basis_dim":120,"reduced_rank":26,"unimodular_left_inverse":true}
+{"event":"symmetry_group","aut_f_order":12,"isomorphic_to":"S_3 x Z_2 = Aut(K_3 box K_2)","exact_verification":"3^6 tensor grid for K^2 and inversion parity for D"}
+{"event":"search_milp_lazy_cuts","iterations":55,"cuts":158,"infeasible_up_to":19,"first_connected_weight":20,"tiles":14,"tile_sizes":[1,1,1,1,1,1,1,1,2,2,2,2,2,2]}
+{"event":"enum_m1_w20","aut_f_orbits":1,"stabilizer_order":2,"orbit_size_mod_f2_6":6,"distinct_real_sets":384,"zero_holonomy":true,"bad_pairs":0}
+{"event":"farkas_proof_19_m1","branches":168,"leaves":169,"cuts":120,"gzip_bytes":32115}
+{"event":"farkas_proof_19_mult_orbits","orbits":53,"ge3":20,"opp2":11,"same2":22,"branches":5612,"leaves":5665,"gzip_bytes":516225}
+{"event":"farkas_proof_20_m1_unique","branches":784,"leaves":785,"cuts":192,"gzip_bytes":108629}
+{"event":"farkas_proof_20_mult_orbits","orbits":53,"ge3":20,"opp2":11,"same2":22,"branches":14577,"leaves":14630,"gzip_bytes":1654757,"disconnected_quotient_hits":[{"kind":"same2","rep":39,"reason":"no_hol_k=19"}]}
+{"event":"canonical_witness","file":"submission/chambers.json","sha256":"8a3d96226b6b7a651de72bda5c0698288fcee5012284e2e8a0c170e2928fe0e0","minus_signs":"12/140","stabilizer":"(2 4)(3 5)","internal_facets":28,"exposed_facets":84,"pt_q_rank":20,"pt_pivot_minor_det":-1,"cw_euler_char":1,"solid_3cubes":1,"codim2_null_faces":8}
+{"event":"official_checker","valid":true,"level":"A","milestone":"L3","score":1,"objective":1,"improves_record":true,"chambers":20,"facet_connected_components":1}
+{"event":"verification","double_run_byte_identical":true,"tamper_rejected":"16/16","total_farkas_leaves":21249,"stdlib_only":true}

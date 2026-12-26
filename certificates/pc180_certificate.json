@@ -1,0 +1,253 @@
+{
+  "atomic_model": {
+    "aut_f_order": 12,
+    "bad_poles": [
+      "25",
+      "27",
+      "34",
+      "36",
+      "47",
+      "56"
+    ],
+    "dihedral_orders": 360,
+    "good_self_loops": 0,
+    "kk_basis_dim": 120,
+    "quotient_edges": 423,
+    "real_chambers": 23040,
+    "reduced_rank": 26,
+    "super_chamber_size_histogram": {
+      "1": 30,
+      "13": 6,
+      "2": 30,
+      "3": 12,
+      "5": 6,
+      "6": 12,
+      "9": 6
+    },
+    "super_chambers": 102,
+    "tau_compatible_edges_204": 846
+  },
+  "checker_verdict": {
+    "chambers": 20,
+    "facet_connected_components": 1,
+    "improves_record": true,
+    "level": "A",
+    "message": "Exact form and fifteen collinear factors verified",
+    "milestone": "L3",
+    "objective": 1,
+    "score": 1,
+    "valid": true
+  },
+  "geometry_audit": {
+    "aut_f_x_f2_6_orbit_size": 384,
+    "codim2_null_disjoint_pairs": {
+      "13_46": 2,
+      "15_26": 2,
+      "16_35": 2,
+      "26_37": 1,
+      "46_57": 1
+    },
+    "codim2_null_disjoint_total": 8,
+    "cw_euler_characteristic": 1,
+    "pt_pivot_minor_det": -1,
+    "pt_q_rank": 20,
+    "published_eq101": {
+      "chambers": 24,
+      "components": [
+        5,
+        5,
+        5,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "exposed_facets": 132,
+      "facet_connected_components": 9,
+      "internal_bad_facets": 18,
+      "internal_facets": 18,
+      "internal_good_facets": 0
+    },
+    "solid_3cubes_count": 1,
+    "squares_count": 10,
+    "stabilizer_elements": [
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        0
+      ],
+      [
+        [
+          1,
+          4,
+          5,
+          2,
+          3,
+          6,
+          7
+        ],
+        0
+      ]
+    ],
+    "stabilizer_order": 2,
+    "tile_count": 14,
+    "tile_sizes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "minimality_proof": {
+    "certified_global_min_chambers": 20,
+    "m1_branches": 168,
+    "m1_cuts": 120,
+    "m1_farkas_leaves": 169,
+    "mult_ge2": {
+      "branches": 5612,
+      "disconnected_quotient_hits": [],
+      "farkas_leaves": 5665,
+      "ge3_orbits": 20,
+      "opp2_orbits": 11,
+      "orbits": 53,
+      "same2_orbits": 22
+    },
+    "total_farkas_leaves": 5834,
+    "zero_solver_trust": true
+  },
+  "problem": "PC-180",
+  "schema": "pc180-certificate/1",
+  "submission": {
+    "chambers": 20,
+    "components": [
+      20
+    ],
+    "degree_distribution": {
+      "1": 4,
+      "2": 6,
+      "3": 2,
+      "4": 6,
+      "5": 2
+    },
+    "exposed_facets": 84,
+    "exposed_per_pole": {
+      "12": 2,
+      "13": 3,
+      "14": 2,
+      "15": 3,
+      "16": 8,
+      "17": 2,
+      "23": 8,
+      "24": 4,
+      "26": 10,
+      "35": 2,
+      "37": 5,
+      "45": 8,
+      "46": 10,
+      "57": 5,
+      "67": 12
+    },
+    "facet_connected_components": 1,
+    "internal_bad_facets": {
+      "25": 3,
+      "34": 3
+    },
+    "internal_facets": 28,
+    "internal_good_facets": 22
+  },
+  "submission_sha256": "8a3d96226b6b7a651de72bda5c0698288fcee5012284e2e8a0c170e2928fe0e0",
+  "uniqueness_proof": {
+    "m1_aut_f_orbits": 1,
+    "m1_branches": 784,
+    "m1_cuts": 192,
+    "m1_farkas_leaves": 785,
+    "mult_ge2": {
+      "branches": 14577,
+      "disconnected_quotient_hits": [
+        {
+          "active": [
+            [
+              8,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              33,
+              1
+            ],
+            [
+              37,
+              1
+            ],
+            [
+              39,
+              2
+            ],
+            [
+              67,
+              1
+            ],
+            [
+              85,
+              1
+            ],
+            [
+              87,
+              1
+            ],
+            [
+              89,
+              1
+            ],
+            [
+              126,
+              1
+            ],
+            [
+              173,
+              1
+            ],
+            [
+              192,
+              1
+            ]
+          ],
+          "kind": "same2",
+          "reason": "no_hol_k=19",
+          "rep": 39
+        }
+      ],
+      "farkas_leaves": 14630,
+      "ge3_orbits": 20,
+      "opp2_orbits": 11,
+      "orbits": 53,
+      "same2_orbits": 22
+    }
+  }
+}

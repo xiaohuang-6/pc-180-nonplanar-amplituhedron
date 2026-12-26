@@ -1,0 +1,86 @@
+{
+  "checker_verdict": {
+    "chambers": 20,
+    "facet_connected_components": 1,
+    "improves_record": true,
+    "level": "A",
+    "message": "Exact form and fifteen collinear factors verified",
+    "milestone": "L3",
+    "objective": 1,
+    "score": 1,
+    "valid": true
+  },
+  "files": {
+    ".gitignore": {
+      "bytes": 78,
+      "sha256": "94cefe029a1f2facd160efa9c411aaff1a56608c177e18e936b7daeb140b5520"
+    },
+    "LICENSE": {
+      "bytes": 311,
+      "sha256": "8e82d5615c6f60a4d9a4a97163ae0a9d6b58b954aa25c78fbf8575546eeb61b4"
+    },
+    "README.md": {
+      "bytes": 5228,
+      "sha256": "2a79f98128b90a2f47fdab637a32c44575973eec60255a16015cf8b2c9bd8c76"
+    },
+    "certificates/pc180_certificate.json": {
+      "bytes": 4522,
+      "sha256": "7ef146afbe3cc6f03f3879efff442263a81b21540756839a9e441e4ce0da82c1"
+    },
+    "certificates/proof_19_m1.json.gz": {
+      "bytes": 32115,
+      "sha256": "b8da2655ea67de472070a5e55d49bce4b748b9f88e20bd676a180f85a23d07e8"
+    },
+    "certificates/proof_19_mult_orbits.json.gz": {
+      "bytes": 516225,
+      "sha256": "43dfa2ae5b83605f2e5ab01726e2824d38ef985a1d1c409e40952cddbca1b0a1"
+    },
+    "certificates/proof_20_m1_unique.json.gz": {
+      "bytes": 108629,
+      "sha256": "0e03554e87414eb0ac552123b8922f746599da3a82ea918fb14f861b5ffbbf4f"
+    },
+    "certificates/proof_20_mult_orbits.json.gz": {
+      "bytes": 1654757,
+      "sha256": "6c50d532dbecfbb4793f2e008d217656941b796129f3a936026b68101af16e81"
+    },
+    "check_output.txt": {
+      "bytes": 215,
+      "sha256": "7e5c52218498a6981f7e4a962b569d17dd3bc1db6b4311314a57d7816ea3c4a7"
+    },
+    "log.md": {
+      "bytes": 5158,
+      "sha256": "a7200d913226327a1ff52aefa01c889286d320394cea1fd105ff75c0237418e6"
+    },
+    "proof.md": {
+      "bytes": 18835,
+      "sha256": "04355fdd70f6fbf6041ede52c487cb8528b3720b31d83864c389f00367a99cd3"
+    },
+    "src/generate_proofs.py": {
+      "bytes": 10978,
+      "sha256": "50957ebc33c9ade4c650b6f68c920e89b4eb6271d325e303fc9627588e502e7f"
+    },
+    "submission/chambers.json": {
+      "bytes": 575,
+      "sha256": "8a3d96226b6b7a651de72bda5c0698288fcee5012284e2e8a0c170e2928fe0e0"
+    },
+    "trace/events.jsonl": {
+      "bytes": 2450,
+      "sha256": "02da4bae7cc04688ad43629cd5497e744f2df9e6a87fe30f228f9b32c44d7883"
+    },
+    "verify.sh": {
+      "bytes": 207,
+      "sha256": "fe523bd7587dd59563002a5397f88f01822f0bd31c51d4daefe4768164644339"
+    },
+    "verify_all.py": {
+      "bytes": 45934,
+      "sha256": "1c7dfccd8c04f202f521c0bae8982ec26e707a09297781ea5ae3f201f55f04fe"
+    },
+    "verify_tamper.py": {
+      "bytes": 5561,
+      "sha256": "916e4d1b0dfcff1c61aa6c48f38e347aea8c5dbd0721f729d0db22e62c453c77"
+    }
+  },
+  "problem": "PC-180",
+  "schema": "pc180-manifest/1",
+  "submission_file": "submission/chambers.json"
+}
